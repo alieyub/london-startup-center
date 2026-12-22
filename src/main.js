@@ -1,5 +1,6 @@
 import './fonts.css';
 import './style.css';
+import './consent.js';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
